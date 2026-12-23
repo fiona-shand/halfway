@@ -5,7 +5,8 @@ import { explainWinner } from "../core/explain";
 import { DEFAULT_OPTIONS, rankCandidates } from "../core/scoring";
 import type { Trip } from "../core/types";
 import { getCity } from "../data/cities";
-import { candidatesFromSnapshot, type FareSnapshot } from "../providers/snapshot";
+import type { SavedTrip } from "../data/load-trips";
+import { candidatesFromSnapshot } from "../providers/snapshot";
 import type { MapData } from "../map/build-map";
 import { BalanceBar } from "./balance-bar";
 import { RouteMap } from "./route-map";
@@ -18,7 +19,25 @@ const isHome = (trip: Trip) => trip.fareUsd === 0 && trip.travelHours === 0;
 const day = (iso: string) =>
   new Date(iso).toLocaleDateString("en-US", { month: "long", day: "numeric", timeZone: "UTC" });
 
-export function Planner({ snapshot, map }: { snapshot: FareSnapshot; map: MapData }) {
+const pairName = (trip: SavedTrip) =>
+  `${getCity(trip.snapshot.originA).name} and ${getCity(trip.snapshot.originB).name}`;
+
+type Props = { trips: SavedTrip[]; maps: Record<string, MapData> };
+
+export function Planner({ trips, maps }: Props) {
+  const [trip, setTrip] = useState(trips[0]!);
+  const { snapshot } = trip;
+  const map = maps[trip.pairId]!;
+  const pairs = trips.filter((t, i) => trips.findIndex((u) => u.pairId === t.pairId) === i);
+  const stays = trips.filter((t) => t.pairId === trip.pairId);
+
+  /** Keeps the current length of stay when the new pair has it. */
+  function choose(pairId: string, stayId: string) {
+    const options = trips.filter((t) => t.pairId === pairId);
+    setTrip(options.find((t) => t.stayId === stayId) ?? options[0]!);
+    setPicked(null);
+  }
+
   const [fairness, setFairness] = useState(DEFAULT_OPTIONS.fairness);
   const [hourlyValueUsd, setHourlyValueUsd] = useState(DEFAULT_OPTIONS.hourlyValueUsd);
   /** A city chosen from the list. Null means the map follows the winner. */
@@ -56,9 +75,27 @@ export function Planner({ snapshot, map }: { snapshot: FareSnapshot; map: MapDat
       <header className="masthead">
         <p className="wordmark">Halfway</p>
         <p>
-          {nameA} and {nameB}, {day(snapshot.departDate)} to {day(snapshot.returnDate)}
+          {day(snapshot.departDate)} to {day(snapshot.returnDate)}
         </p>
       </header>
+
+      <p className="trip">
+        We live in{" "}
+        <Choice
+          label="Home cities"
+          value={trip.pairId}
+          options={pairs.map((t) => [t.pairId, pairName(t)])}
+          onChange={(id) => choose(id, trip.stayId)}
+        />{" "}
+        and want to meet for{" "}
+        <Choice
+          label="Length of stay"
+          value={trip.stayId}
+          options={stays.map((t) => [t.stayId, t.stayLabel])}
+          onChange={(id) => choose(trip.pairId, id)}
+        />
+        .
+      </p>
 
       <div className="top">
         <section className="answer" aria-live="polite">
@@ -163,11 +200,33 @@ export function Planner({ snapshot, map }: { snapshot: FareSnapshot; map: MapDat
 
       <footer className="note">
         <p>
-          Round-trip fares saved on {day(snapshot.capturedAt)}, not live prices. Travel time is the
-          outbound flight doubled. Hotels and getting to the airport are not included.
+          The dates are a fixed example, with round-trip fares saved on {day(snapshot.capturedAt)}.
+          Travel time is the outbound flight doubled. Hotels and getting to the airport are not
+          included.
         </p>
       </footer>
     </main>
+  );
+}
+
+type ChoiceProps = {
+  label: string;
+  value: string;
+  options: [id: string, name: string][];
+  onChange: (id: string) => void;
+};
+
+/** An inline menu, or plain text when there is nothing to choose between. */
+function Choice({ label, value, options, onChange }: ChoiceProps) {
+  if (options.length < 2) return <strong>{options[0]?.[1]}</strong>;
+  return (
+    <select aria-label={label} value={value} onChange={(e) => onChange(e.target.value)}>
+      {options.map(([id, name]) => (
+        <option key={id} value={id}>
+          {name}
+        </option>
+      ))}
+    </select>
   );
 }
 

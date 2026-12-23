@@ -35,7 +35,9 @@ describe("parseOptions", () => {
 
   it("skips itineraries with no price or duration", () => {
     expect(
-      parseOptions({ best_flights: [{ total_duration: 480 }, { price: 200 }, { price: 0, total_duration: 60 }] }),
+      parseOptions({
+        best_flights: [{ total_duration: 480 }, { price: 200 }, { price: 0, total_duration: 60 }],
+      }),
     ).toEqual([]);
   });
 

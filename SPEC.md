@@ -2,18 +2,19 @@
 
 Two people in different cities want to meet. Halfway ranks where they should go, and shows what each person pays in money and time.
 
-**v1 is done when** a stranger can open the live link, pick two cities, move one slider from "cheapest" to "fairest", and understand why the top result won.
+**v1 is done when** a stranger can open the live link, pick a pair of cities and a length of stay, move one slider from "cheapest" to "fairest", and understand why the top result won.
 
 ## Scope
 
 **In**
-- Any two origin airports, one set of dates, up to 20 candidate destinations
+- Three example city pairs, a long weekend or a week, up to 20 destinations each
 - Ranked list, plus a map with both routes drawn to the selected destination
 - A cheapest-to-fairest slider and a "what is an hour of travel worth to you?" control
 - The two "one of you just visits the other" options, as a baseline
 - A saved demo dataset, so the public site works with no API key
 
 **Out**
+- Searching any two cities: it needs a server and a paid fare quota
 - Logins, calendars, PTO, trip history, booking, more than two people
 - Natural-language search (this is v1.1, see the end)
 

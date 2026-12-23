@@ -8,7 +8,7 @@ Finds the fairest place for two people in different cities to meet.
 
 Move one slider between the lowest total and the fairest split, and another to say what an hour of travel is worth to you. The ranking, the reason for the top pick and the map update as you go.
 
-**Status:** working demo on saved Minneapolis and London fares. Still to come: choosing your own cities. See [SPEC.md](SPEC.md) for the plan.
+**Status:** working demo on saved fares for a few example trips. See [SPEC.md](SPEC.md) for the plan.
 
 ## How it ranks
 
@@ -31,14 +31,14 @@ npm run typecheck
 
 ### Capturing demo fares
 
-The public demo reads saved fares, so visitors never use up an API quota. To save a new set, copy `.env.example` to `.env`, add a [SerpApi](https://serpapi.com) key, then:
+The public demo reads saved fares, so visitors never use up an API quota. Trips are listed in `src/data/trips.ts`. To save any that are missing, copy `.env.example` to `.env`, add a [SerpApi](https://serpapi.com) key, then:
 
 ```bash
-npm run capture -- --dry-run   # lists the searches
+npm run capture -- --dry-run   # counts the searches
 npm run capture                # runs them
 ```
 
-A full run is 38 searches.
+Each destination takes two searches. To refresh a trip, delete its file in `src/data/fares` first.
 
 ## Known limits
 

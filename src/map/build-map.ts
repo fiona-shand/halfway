@@ -2,7 +2,8 @@ import { geoDistance, geoInterpolate, geoOrthographic, geoPath } from "d3-geo";
 import { feature } from "topojson-client";
 import type { GeometryCollection, Topology } from "topojson-specification";
 import landTopology from "world-atlas/land-110m.json";
-import { CITIES, getCity, type City } from "../data/cities";
+import { getCity, type City } from "../data/cities";
+import type { Pair } from "../data/trips";
 
 export const MAP_SIZE = 520;
 
@@ -18,17 +19,27 @@ export type MapData = {
 
 const position = (city: City): [number, number] => [city.lon, city.lat];
 
-/** A globe facing the midpoint between the two origins. Runs at build time. */
-export function buildMap(originA: string, originB: string): MapData {
+/** How much of the view the furthest city may reach. Smaller zooms out. */
+const REACH = 1 / 1.5;
+
+/**
+ * A view of the globe from above the midpoint between the two origins, zoomed
+ * to fit every destination. Runs at build time.
+ */
+export function buildMap({ originA, originB, destinations }: Pair): MapData {
   const a = position(getCity(originA));
   const b = position(getCity(originB));
-  const [lon, lat] = geoInterpolate(a, b)(0.5);
+  const centre = geoInterpolate(a, b)(0.5);
+  const cityList = [originA, originB, ...destinations].map(getCity);
+
+  const furthest = Math.max(...cityList.map((c) => geoDistance(centre, position(c))));
+  const horizon = Math.min(furthest / REACH, Math.PI / 2);
 
   const projection = geoOrthographic()
-    .rotate([-lon, -lat])
+    .rotate([-centre[0], -centre[1]])
     .translate([MAP_SIZE / 2, MAP_SIZE / 2])
-    .scale(MAP_SIZE / 2)
-    .clipAngle(90)
+    .scale(MAP_SIZE / 2 / Math.sin(horizon))
+    .clipAngle((horizon * 180) / Math.PI)
     .precision(0.3);
   const path = geoPath(projection).digits(1);
 
@@ -36,11 +47,11 @@ export function buildMap(originA: string, originB: string): MapData {
   const cities: MapData["cities"] = {};
   const routes: MapData["routes"] = {};
 
-  for (const city of CITIES) {
+  for (const city of cityList) {
     const to = position(city);
     const point = projection(to);
-    if (!point || geoDistance([lon, lat], to) >= Math.PI / 2) {
-      throw new Error(`${city.name} is on the far side of the globe`);
+    if (!point || furthest >= Math.PI / 2) {
+      throw new Error(`${originA} and ${originB} need more than half the globe`);
     }
     cities[city.id] = { x: Math.round(point[0] * 10) / 10, y: Math.round(point[1] * 10) / 10 };
 
