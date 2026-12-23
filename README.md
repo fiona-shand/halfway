@@ -2,7 +2,11 @@
 
 Finds the fairest place for two people in different cities to meet.
 
-**Status:** early. Scoring and fare capture are written and tested; the demo fares and the UI are still to come. See [SPEC.md](SPEC.md) for the plan.
+![Halfway ranking destinations for Minneapolis and London](docs/screenshot.png)
+
+Move one slider between the lowest total and the fairest split, and another to say what an hour of travel is worth to you. The ranking and the reason for the top pick update as you go.
+
+**Status:** working demo on saved Minneapolis and London fares. Still to come: a map and choosing your own cities. See [SPEC.md](SPEC.md) for the plan.
 
 ## How it ranks
 
@@ -18,13 +22,14 @@ Needs Node 22+.
 
 ```bash
 npm install
+npm run dev
 npm test
 npm run typecheck
 ```
 
 ### Capturing demo fares
 
-The public demo will read saved fares, so visitors never use up an API quota. To save a new set, copy `.env.example` to `.env`, add a [SerpApi](https://serpapi.com) key, then:
+The public demo reads saved fares, so visitors never use up an API quota. To save a new set, copy `.env.example` to `.env`, add a [SerpApi](https://serpapi.com) key, then:
 
 ```bash
 npm run capture -- --dry-run   # lists the searches
@@ -32,6 +37,11 @@ npm run capture                # runs them
 ```
 
 A full run is 38 searches.
+
+## Known limits
+
+- Travel time is the outbound flight doubled, because round-trip searches only report the outbound leg.
+- Hotels and getting to the airport are not counted, which flatters expensive cities.
 
 ## Data
 

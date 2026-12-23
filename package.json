@@ -7,15 +7,25 @@
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "capture": "tsx --env-file-if-exists=.env scripts/capture-fares.ts"
+    "capture": "tsx --env-file-if-exists=.env scripts/capture-fares.ts",
+    "dev": "next dev",
+    "build": "next build"
   },
   "engines": {
     "node": ">=22"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/overpass": "^5.3.1",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }

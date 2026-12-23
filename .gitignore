@@ -5,3 +5,7 @@ coverage/
 .DS_Store
 *.tsbuildinfo
 .cache/
+.next/
+out/
+next-env.d.ts
+.vercel
