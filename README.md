@@ -18,6 +18,16 @@ Each person's trip becomes one number, their *burden*: the fare plus the value o
 
 At `fairness = 0` the lowest combined burden wins. At `fairness = 1` the winner is the best option for whoever has it worse.
 
+## How I built this
+
+The main choices, and why:
+
+- **Fairness is a slider, not a rule.** Cheapest and fairest are often different cities, so the person choosing sets the balance.
+- **It stops at 1 on purpose.** Beyond that, making one person's trip worse would improve the score. The [spec](SPEC.md) shows the sums.
+- **The demo uses saved fares.** It costs nothing to run and needs no key, but it only covers the example trips.
+
+The spec sets the scope and scoring, with a worked example to test against. Built with AI coding tools.
+
 ## Development
 
 Needs Node 22+.
