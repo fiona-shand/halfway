@@ -1,0 +1,18 @@
+{
+  "name": "halfway",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Finds the fairest place for two people in different cities to meet.",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
