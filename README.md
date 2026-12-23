@@ -48,3 +48,7 @@ Each destination takes two searches. To refresh a trip, delete its file in `src/
 ## Data
 
 Airport coordinates come from [OurAirports](https://ourairports.com/data/). Map outlines come from [Natural Earth](https://www.naturalearthdata.com) via [world-atlas](https://github.com/topojson/world-atlas).
+
+## License
+
+[MIT](LICENSE)

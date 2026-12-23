@@ -204,6 +204,10 @@ export function Planner({ trips, maps }: Props) {
           Travel time is the outbound flight doubled. Hotels and getting to the airport are not
           included.
         </p>
+        <p>
+          Made by <a href="https://www.linkedin.com/in/fiona-shand">Fiona Shand</a>.{" "}
+          <a href="https://github.com/fiona-shand/halfway">See the code</a>.
+        </p>
       </footer>
     </main>
   );
