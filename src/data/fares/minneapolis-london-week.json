@@ -1,0 +1,633 @@
+{
+  "capturedAt": "2026-12-23T16:58:50.693Z",
+  "originA": "minneapolis",
+  "originB": "london",
+  "departDate": "2027-03-12",
+  "returnDate": "2027-03-21",
+  "routes": [
+    {
+      "from": "london",
+      "to": "minneapolis",
+      "options": [
+        {
+          "fareUsd": 1207,
+          "travelHours": 25
+        },
+        {
+          "fareUsd": 1223,
+          "travelHours": 17.93
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "london",
+      "options": [
+        {
+          "fareUsd": 1194,
+          "travelHours": 38.17
+        },
+        {
+          "fareUsd": 1316,
+          "travelHours": 23.07
+        },
+        {
+          "fareUsd": 1364,
+          "travelHours": 22.8
+        },
+        {
+          "fareUsd": 1431,
+          "travelHours": 21.5
+        },
+        {
+          "fareUsd": 1525,
+          "travelHours": 15.83
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "reykjavik",
+      "options": [
+        {
+          "fareUsd": 1022,
+          "travelHours": 12.33
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "reykjavik",
+      "options": [
+        {
+          "fareUsd": 132,
+          "travelHours": 6.83
+        },
+        {
+          "fareUsd": 146,
+          "travelHours": 6.17
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "dublin",
+      "options": [
+        {
+          "fareUsd": 1177,
+          "travelHours": 24.63
+        },
+        {
+          "fareUsd": 1417,
+          "travelHours": 20.8
+        },
+        {
+          "fareUsd": 1428,
+          "travelHours": 19.67
+        },
+        {
+          "fareUsd": 2221,
+          "travelHours": 14.83
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "dublin",
+      "options": [
+        {
+          "fareUsd": 81,
+          "travelHours": 2.67
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "edinburgh",
+      "options": [
+        {
+          "fareUsd": 1288,
+          "travelHours": 67.83
+        },
+        {
+          "fareUsd": 1679,
+          "travelHours": 22.33
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "edinburgh",
+      "options": [
+        {
+          "fareUsd": 48,
+          "travelHours": 2.67
+        },
+        {
+          "fareUsd": 64,
+          "travelHours": 2.5
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "boston",
+      "options": [
+        {
+          "fareUsd": 275,
+          "travelHours": 5.37
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "boston",
+      "options": [
+        {
+          "fareUsd": 547,
+          "travelHours": 32.67
+        },
+        {
+          "fareUsd": 552,
+          "travelHours": 23.17
+        },
+        {
+          "fareUsd": 557,
+          "travelHours": 22.5
+        },
+        {
+          "fareUsd": 598,
+          "travelHours": 15.17
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "new-york",
+      "options": [
+        {
+          "fareUsd": 285,
+          "travelHours": 5.13
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "new-york",
+      "options": [
+        {
+          "fareUsd": 474,
+          "travelHours": 25.33
+        },
+        {
+          "fareUsd": 479,
+          "travelHours": 24.5
+        },
+        {
+          "fareUsd": 526,
+          "travelHours": 15.83
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "montreal",
+      "options": [
+        {
+          "fareUsd": 739,
+          "travelHours": 29.3
+        },
+        {
+          "fareUsd": 882,
+          "travelHours": 5.2
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "montreal",
+      "options": [
+        {
+          "fareUsd": 710,
+          "travelHours": 19.83
+        },
+        {
+          "fareUsd": 744,
+          "travelHours": 15.33
+        },
+        {
+          "fareUsd": 748,
+          "travelHours": 15
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "toronto",
+      "options": [
+        {
+          "fareUsd": 416,
+          "travelHours": 3.93
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "toronto",
+      "options": [
+        {
+          "fareUsd": 486,
+          "travelHours": 23
+        },
+        {
+          "fareUsd": 521,
+          "travelHours": 15.67
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "washington-dc",
+      "options": [
+        {
+          "fareUsd": 287,
+          "travelHours": 23.9
+        },
+        {
+          "fareUsd": 359,
+          "travelHours": 16.6
+        },
+        {
+          "fareUsd": 389,
+          "travelHours": 5.1
+        },
+        {
+          "fareUsd": 390,
+          "travelHours": 4.7
+        },
+        {
+          "fareUsd": 419,
+          "travelHours": 4.67
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "washington-dc",
+      "options": [
+        {
+          "fareUsd": 555,
+          "travelHours": 26
+        },
+        {
+          "fareUsd": 564,
+          "travelHours": 22.83
+        },
+        {
+          "fareUsd": 598,
+          "travelHours": 17.17
+        },
+        {
+          "fareUsd": 601,
+          "travelHours": 16.83
+        },
+        {
+          "fareUsd": 716,
+          "travelHours": 16.5
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "chicago",
+      "options": [
+        {
+          "fareUsd": 249,
+          "travelHours": 3.1
+        },
+        {
+          "fareUsd": 285,
+          "travelHours": 3
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "chicago",
+      "options": [
+        {
+          "fareUsd": 689,
+          "travelHours": 25.33
+        },
+        {
+          "fareUsd": 692,
+          "travelHours": 22.67
+        },
+        {
+          "fareUsd": 726,
+          "travelHours": 17.5
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "miami",
+      "options": [
+        {
+          "fareUsd": 439,
+          "travelHours": 17.6
+        },
+        {
+          "fareUsd": 510,
+          "travelHours": 12.03
+        },
+        {
+          "fareUsd": 528,
+          "travelHours": 11.2
+        },
+        {
+          "fareUsd": 590,
+          "travelHours": 11.07
+        },
+        {
+          "fareUsd": 610,
+          "travelHours": 7.83
+        },
+        {
+          "fareUsd": 678,
+          "travelHours": 7.27
+        },
+        {
+          "fareUsd": 808,
+          "travelHours": 7.13
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "miami",
+      "options": [
+        {
+          "fareUsd": 553,
+          "travelHours": 28.97
+        },
+        {
+          "fareUsd": 559,
+          "travelHours": 28.83
+        },
+        {
+          "fareUsd": 570,
+          "travelHours": 26.83
+        },
+        {
+          "fareUsd": 593,
+          "travelHours": 19.83
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "amsterdam",
+      "options": [
+        {
+          "fareUsd": 1360,
+          "travelHours": 21
+        },
+        {
+          "fareUsd": 1430,
+          "travelHours": 16.5
+        },
+        {
+          "fareUsd": 1554,
+          "travelHours": 15.83
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "amsterdam",
+      "options": [
+        {
+          "fareUsd": 117,
+          "travelHours": 2.17
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "paris",
+      "options": [
+        {
+          "fareUsd": 1327,
+          "travelHours": 21.17
+        },
+        {
+          "fareUsd": 1595,
+          "travelHours": 16.83
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "paris",
+      "options": [
+        {
+          "fareUsd": 92,
+          "travelHours": 2.67
+        },
+        {
+          "fareUsd": 105,
+          "travelHours": 2.5
+        },
+        {
+          "fareUsd": 160,
+          "travelHours": 2.33
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "lisbon",
+      "options": [
+        {
+          "fareUsd": 1308,
+          "travelHours": 24.57
+        },
+        {
+          "fareUsd": 1574,
+          "travelHours": 23.33
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "lisbon",
+      "options": [
+        {
+          "fareUsd": 92,
+          "travelHours": 5.67
+        },
+        {
+          "fareUsd": 99,
+          "travelHours": 5.33
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "madrid",
+      "options": [
+        {
+          "fareUsd": 1498,
+          "travelHours": 23.7
+        },
+        {
+          "fareUsd": 1809,
+          "travelHours": 23.5
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "madrid",
+      "options": [
+        {
+          "fareUsd": 84,
+          "travelHours": 5
+        },
+        {
+          "fareUsd": 209,
+          "travelHours": 4.83
+        },
+        {
+          "fareUsd": 218,
+          "travelHours": 4.67
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "barcelona",
+      "options": [
+        {
+          "fareUsd": 1450,
+          "travelHours": 25.33
+        },
+        {
+          "fareUsd": 1988,
+          "travelHours": 24.33
+        },
+        {
+          "fareUsd": 2066,
+          "travelHours": 23.9
+        },
+        {
+          "fareUsd": 2838,
+          "travelHours": 23.33
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "barcelona",
+      "options": [
+        {
+          "fareUsd": 123,
+          "travelHours": 4.33
+        },
+        {
+          "fareUsd": 139,
+          "travelHours": 4.17
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "rome",
+      "options": [
+        {
+          "fareUsd": 1181,
+          "travelHours": 25.17
+        },
+        {
+          "fareUsd": 1759,
+          "travelHours": 24
+        },
+        {
+          "fareUsd": 2084,
+          "travelHours": 23.17
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "rome",
+      "options": [
+        {
+          "fareUsd": 179,
+          "travelHours": 5.17
+        },
+        {
+          "fareUsd": 241,
+          "travelHours": 4.83
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "copenhagen",
+      "options": [
+        {
+          "fareUsd": 997,
+          "travelHours": 31
+        },
+        {
+          "fareUsd": 1081,
+          "travelHours": 20.67
+        },
+        {
+          "fareUsd": 2895,
+          "travelHours": 20.5
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "copenhagen",
+      "options": [
+        {
+          "fareUsd": 63,
+          "travelHours": 3.5
+        }
+      ]
+    },
+    {
+      "from": "minneapolis",
+      "to": "berlin",
+      "options": [
+        {
+          "fareUsd": 1183,
+          "travelHours": 21.17
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "berlin",
+      "options": [
+        {
+          "fareUsd": 123,
+          "travelHours": 3.83
+        },
+        {
+          "fareUsd": 141,
+          "travelHours": 3.5
+        },
+        {
+          "fareUsd": 313,
+          "travelHours": 3.33
+        }
+      ]
+    }
+  ]
+}

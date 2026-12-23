@@ -1,0 +1,489 @@
+{
+  "capturedAt": "2026-12-23T17:02:16.373Z",
+  "originA": "new-york",
+  "originB": "los-angeles",
+  "departDate": "2027-03-12",
+  "returnDate": "2027-03-15",
+  "routes": [
+    {
+      "from": "los-angeles",
+      "to": "new-york",
+      "options": [
+        {
+          "fareUsd": 307,
+          "travelHours": 10
+        },
+        {
+          "fareUsd": 439,
+          "travelHours": 9.9
+        }
+      ]
+    },
+    {
+      "from": "new-york",
+      "to": "los-angeles",
+      "options": [
+        {
+          "fareUsd": 307,
+          "travelHours": 12.03
+        }
+      ]
+    },
+    {
+      "from": "new-york",
+      "to": "chicago",
+      "options": [
+        {
+          "fareUsd": 302,
+          "travelHours": 20.3
+        },
+        {
+          "fareUsd": 320,
+          "travelHours": 4.83
+        }
+      ]
+    },
+    {
+      "from": "los-angeles",
+      "to": "chicago",
+      "options": [
+        {
+          "fareUsd": 266,
+          "travelHours": 8.6
+        },
+        {
+          "fareUsd": 345,
+          "travelHours": 8
+        },
+        {
+          "fareUsd": 346,
+          "travelHours": 7.87
+        },
+        {
+          "fareUsd": 396,
+          "travelHours": 7.83
+        }
+      ]
+    },
+    {
+      "from": "new-york",
+      "to": "denver",
+      "options": [
+        {
+          "fareUsd": 267,
+          "travelHours": 22.27
+        },
+        {
+          "fareUsd": 298,
+          "travelHours": 21.4
+        },
+        {
+          "fareUsd": 355,
+          "travelHours": 9.33
+        },
+        {
+          "fareUsd": 356,
+          "travelHours": 8.97
+        }
+      ]
+    },
+    {
+      "from": "los-angeles",
+      "to": "denver",
+      "options": [
+        {
+          "fareUsd": 196,
+          "travelHours": 4.87
+        },
+        {
+          "fareUsd": 367,
+          "travelHours": 4.67
+        },
+        {
+          "fareUsd": 401,
+          "travelHours": 4.5
+        }
+      ]
+    },
+    {
+      "from": "new-york",
+      "to": "dallas",
+      "options": [
+        {
+          "fareUsd": 228,
+          "travelHours": 22.17
+        },
+        {
+          "fareUsd": 271,
+          "travelHours": 18.17
+        },
+        {
+          "fareUsd": 296,
+          "travelHours": 8.33
+        },
+        {
+          "fareUsd": 579,
+          "travelHours": 7.5
+        }
+      ]
+    },
+    {
+      "from": "los-angeles",
+      "to": "dallas",
+      "options": [
+        {
+          "fareUsd": 202,
+          "travelHours": 6.13
+        },
+        {
+          "fareUsd": 441,
+          "travelHours": 6
+        }
+      ]
+    },
+    {
+      "from": "new-york",
+      "to": "austin",
+      "options": [
+        {
+          "fareUsd": 295,
+          "travelHours": 25.2
+        },
+        {
+          "fareUsd": 360,
+          "travelHours": 24.33
+        },
+        {
+          "fareUsd": 397,
+          "travelHours": 8.6
+        },
+        {
+          "fareUsd": 420,
+          "travelHours": 8.57
+        },
+        {
+          "fareUsd": 481,
+          "travelHours": 8.47
+        }
+      ]
+    },
+    {
+      "from": "los-angeles",
+      "to": "austin",
+      "options": [
+        {
+          "fareUsd": 253,
+          "travelHours": 21.1
+        },
+        {
+          "fareUsd": 332,
+          "travelHours": 5.83
+        },
+        {
+          "fareUsd": 353,
+          "travelHours": 5.8
+        },
+        {
+          "fareUsd": 622,
+          "travelHours": 5.67
+        }
+      ]
+    },
+    {
+      "from": "new-york",
+      "to": "nashville",
+      "options": [
+        {
+          "fareUsd": 240,
+          "travelHours": 16.33
+        },
+        {
+          "fareUsd": 307,
+          "travelHours": 5.37
+        },
+        {
+          "fareUsd": 308,
+          "travelHours": 5.27
+        },
+        {
+          "fareUsd": 321,
+          "travelHours": 5.23
+        },
+        {
+          "fareUsd": 402,
+          "travelHours": 4.9
+        }
+      ]
+    },
+    {
+      "from": "los-angeles",
+      "to": "nashville",
+      "options": [
+        {
+          "fareUsd": 412,
+          "travelHours": 12.2
+        },
+        {
+          "fareUsd": 525,
+          "travelHours": 7.83
+        },
+        {
+          "fareUsd": 526,
+          "travelHours": 7.8
+        }
+      ]
+    },
+    {
+      "from": "new-york",
+      "to": "new-orleans",
+      "options": [
+        {
+          "fareUsd": 246,
+          "travelHours": 21.93
+        },
+        {
+          "fareUsd": 266,
+          "travelHours": 21.07
+        },
+        {
+          "fareUsd": 273,
+          "travelHours": 10.9
+        },
+        {
+          "fareUsd": 340,
+          "travelHours": 7.03
+        },
+        {
+          "fareUsd": 450,
+          "travelHours": 6.93
+        },
+        {
+          "fareUsd": 646,
+          "travelHours": 6.63
+        }
+      ]
+    },
+    {
+      "from": "los-angeles",
+      "to": "new-orleans",
+      "options": [
+        {
+          "fareUsd": 261,
+          "travelHours": 7.67
+        },
+        {
+          "fareUsd": 508,
+          "travelHours": 7.07
+        }
+      ]
+    },
+    {
+      "from": "new-york",
+      "to": "miami",
+      "options": [
+        {
+          "fareUsd": 144,
+          "travelHours": 6.5
+        },
+        {
+          "fareUsd": 284,
+          "travelHours": 6.47
+        },
+        {
+          "fareUsd": 362,
+          "travelHours": 6.4
+        },
+        {
+          "fareUsd": 367,
+          "travelHours": 6.37
+        },
+        {
+          "fareUsd": 569,
+          "travelHours": 6.27
+        }
+      ]
+    },
+    {
+      "from": "los-angeles",
+      "to": "miami",
+      "options": [
+        {
+          "fareUsd": 247,
+          "travelHours": 10.07
+        },
+        {
+          "fareUsd": 382,
+          "travelHours": 9.8
+        }
+      ]
+    },
+    {
+      "from": "new-york",
+      "to": "las-vegas",
+      "options": [
+        {
+          "fareUsd": 241,
+          "travelHours": 15.73
+        },
+        {
+          "fareUsd": 257,
+          "travelHours": 12.07
+        },
+        {
+          "fareUsd": 278,
+          "travelHours": 11.87
+        },
+        {
+          "fareUsd": 318,
+          "travelHours": 11.63
+        }
+      ]
+    },
+    {
+      "from": "los-angeles",
+      "to": "las-vegas",
+      "options": [
+        {
+          "fareUsd": 138,
+          "travelHours": 2.33
+        },
+        {
+          "fareUsd": 238,
+          "travelHours": 2.17
+        }
+      ]
+    },
+    {
+      "from": "new-york",
+      "to": "san-francisco",
+      "options": [
+        {
+          "fareUsd": 277,
+          "travelHours": 13.23
+        },
+        {
+          "fareUsd": 279,
+          "travelHours": 13.1
+        },
+        {
+          "fareUsd": 383,
+          "travelHours": 12.77
+        },
+        {
+          "fareUsd": 414,
+          "travelHours": 12.6
+        }
+      ]
+    },
+    {
+      "from": "los-angeles",
+      "to": "san-francisco",
+      "options": [
+        {
+          "fareUsd": 104,
+          "travelHours": 3.17
+        },
+        {
+          "fareUsd": 108,
+          "travelHours": 2.7
+        },
+        {
+          "fareUsd": 197,
+          "travelHours": 2.33
+        }
+      ]
+    },
+    {
+      "from": "new-york",
+      "to": "seattle",
+      "options": [
+        {
+          "fareUsd": 277,
+          "travelHours": 12.93
+        },
+        {
+          "fareUsd": 364,
+          "travelHours": 12.8
+        },
+        {
+          "fareUsd": 538,
+          "travelHours": 12.63
+        }
+      ]
+    },
+    {
+      "from": "los-angeles",
+      "to": "seattle",
+      "options": [
+        {
+          "fareUsd": 209,
+          "travelHours": 12.3
+        },
+        {
+          "fareUsd": 257,
+          "travelHours": 5.77
+        },
+        {
+          "fareUsd": 258,
+          "travelHours": 5.7
+        },
+        {
+          "fareUsd": 288,
+          "travelHours": 5.67
+        },
+        {
+          "fareUsd": 337,
+          "travelHours": 5.6
+        }
+      ]
+    },
+    {
+      "from": "new-york",
+      "to": "mexico-city",
+      "options": [
+        {
+          "fareUsd": 473,
+          "travelHours": 11
+        }
+      ]
+    },
+    {
+      "from": "los-angeles",
+      "to": "mexico-city",
+      "options": [
+        {
+          "fareUsd": 326,
+          "travelHours": 12.33
+        },
+        {
+          "fareUsd": 370,
+          "travelHours": 7.17
+        }
+      ]
+    },
+    {
+      "from": "new-york",
+      "to": "toronto",
+      "options": [
+        {
+          "fareUsd": 282,
+          "travelHours": 3.3
+        },
+        {
+          "fareUsd": 340,
+          "travelHours": 3.23
+        }
+      ]
+    },
+    {
+      "from": "los-angeles",
+      "to": "toronto",
+      "options": [
+        {
+          "fareUsd": 447,
+          "travelHours": 9.5
+        }
+      ]
+    }
+  ]
+}

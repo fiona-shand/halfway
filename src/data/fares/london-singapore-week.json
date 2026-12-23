@@ -1,0 +1,553 @@
+{
+  "capturedAt": "2026-12-23T17:11:12.639Z",
+  "originA": "london",
+  "originB": "singapore",
+  "departDate": "2027-03-12",
+  "returnDate": "2027-03-21",
+  "routes": [
+    {
+      "from": "singapore",
+      "to": "london",
+      "options": [
+        {
+          "fareUsd": 622,
+          "travelHours": 48.33
+        },
+        {
+          "fareUsd": 811,
+          "travelHours": 29.33
+        },
+        {
+          "fareUsd": 822,
+          "travelHours": 29
+        },
+        {
+          "fareUsd": 1017,
+          "travelHours": 28.67
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "singapore",
+      "options": [
+        {
+          "fareUsd": 652,
+          "travelHours": 41.67
+        },
+        {
+          "fareUsd": 707,
+          "travelHours": 31.17
+        },
+        {
+          "fareUsd": 754,
+          "travelHours": 26.67
+        },
+        {
+          "fareUsd": 1028,
+          "travelHours": 26
+        },
+        {
+          "fareUsd": 1069,
+          "travelHours": 25.83
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "istanbul",
+      "options": [
+        {
+          "fareUsd": 165,
+          "travelHours": 7.83
+        },
+        {
+          "fareUsd": 212,
+          "travelHours": 7.5
+        }
+      ]
+    },
+    {
+      "from": "singapore",
+      "to": "istanbul",
+      "options": [
+        {
+          "fareUsd": 616,
+          "travelHours": 32.83
+        },
+        {
+          "fareUsd": 659,
+          "travelHours": 23.67
+        },
+        {
+          "fareUsd": 914,
+          "travelHours": 23.17
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "athens",
+      "options": [
+        {
+          "fareUsd": 106,
+          "travelHours": 7.17
+        }
+      ]
+    },
+    {
+      "from": "singapore",
+      "to": "athens",
+      "options": [
+        {
+          "fareUsd": 666,
+          "travelHours": 37.17
+        },
+        {
+          "fareUsd": 686,
+          "travelHours": 27.5
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "cairo",
+      "options": [
+        {
+          "fareUsd": 536,
+          "travelHours": 17.5
+        },
+        {
+          "fareUsd": 569,
+          "travelHours": 15.33
+        },
+        {
+          "fareUsd": 595,
+          "travelHours": 15.17
+        },
+        {
+          "fareUsd": 665,
+          "travelHours": 10.17
+        },
+        {
+          "fareUsd": 739,
+          "travelHours": 9.83
+        },
+        {
+          "fareUsd": 754,
+          "travelHours": 9.67
+        }
+      ]
+    },
+    {
+      "from": "singapore",
+      "to": "cairo",
+      "options": [
+        {
+          "fareUsd": 692,
+          "travelHours": 27.17
+        },
+        {
+          "fareUsd": 714,
+          "travelHours": 26.67
+        },
+        {
+          "fareUsd": 870,
+          "travelHours": 25.5
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "dubai",
+      "options": [
+        {
+          "fareUsd": 476,
+          "travelHours": 21.5
+        },
+        {
+          "fareUsd": 635,
+          "travelHours": 18.67
+        },
+        {
+          "fareUsd": 653,
+          "travelHours": 18.33
+        },
+        {
+          "fareUsd": 708,
+          "travelHours": 15.5
+        },
+        {
+          "fareUsd": 731,
+          "travelHours": 14
+        },
+        {
+          "fareUsd": 741,
+          "travelHours": 13.67
+        },
+        {
+          "fareUsd": 828,
+          "travelHours": 13.5
+        }
+      ]
+    },
+    {
+      "from": "singapore",
+      "to": "dubai",
+      "options": [
+        {
+          "fareUsd": 464,
+          "travelHours": 25.17
+        },
+        {
+          "fareUsd": 487,
+          "travelHours": 24.5
+        },
+        {
+          "fareUsd": 520,
+          "travelHours": 15
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "doha",
+      "options": [
+        {
+          "fareUsd": 588,
+          "travelHours": 23.83
+        },
+        {
+          "fareUsd": 669,
+          "travelHours": 22.5
+        },
+        {
+          "fareUsd": 771,
+          "travelHours": 13
+        }
+      ]
+    },
+    {
+      "from": "singapore",
+      "to": "doha",
+      "options": [
+        {
+          "fareUsd": 621,
+          "travelHours": 52.67
+        },
+        {
+          "fareUsd": 662,
+          "travelHours": 24.17
+        },
+        {
+          "fareUsd": 689,
+          "travelHours": 15.67
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "muscat",
+      "options": [
+        {
+          "fareUsd": 425,
+          "travelHours": 20.5
+        },
+        {
+          "fareUsd": 610,
+          "travelHours": 14.33
+        }
+      ]
+    },
+    {
+      "from": "singapore",
+      "to": "muscat",
+      "options": [
+        {
+          "fareUsd": 559,
+          "travelHours": 22.33
+        },
+        {
+          "fareUsd": 697,
+          "travelHours": 20.67
+        },
+        {
+          "fareUsd": 730,
+          "travelHours": 14.67
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "delhi",
+      "options": [
+        {
+          "fareUsd": 643,
+          "travelHours": 39
+        },
+        {
+          "fareUsd": 647,
+          "travelHours": 24.83
+        },
+        {
+          "fareUsd": 836,
+          "travelHours": 19.33
+        },
+        {
+          "fareUsd": 859,
+          "travelHours": 17.33
+        },
+        {
+          "fareUsd": 916,
+          "travelHours": 17.17
+        }
+      ]
+    },
+    {
+      "from": "singapore",
+      "to": "delhi",
+      "options": [
+        {
+          "fareUsd": 330,
+          "travelHours": 11.83
+        },
+        {
+          "fareUsd": 550,
+          "travelHours": 11.67
+        },
+        {
+          "fareUsd": 556,
+          "travelHours": 11.5
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "mumbai",
+      "options": [
+        {
+          "fareUsd": 590,
+          "travelHours": 23.67
+        },
+        {
+          "fareUsd": 732,
+          "travelHours": 22.17
+        },
+        {
+          "fareUsd": 744,
+          "travelHours": 18
+        },
+        {
+          "fareUsd": 940,
+          "travelHours": 17.83
+        }
+      ]
+    },
+    {
+      "from": "singapore",
+      "to": "mumbai",
+      "options": [
+        {
+          "fareUsd": 321,
+          "travelHours": 11.17
+        },
+        {
+          "fareUsd": 399,
+          "travelHours": 10.67
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "colombo",
+      "options": [
+        {
+          "fareUsd": 747,
+          "travelHours": 55.33
+        },
+        {
+          "fareUsd": 768,
+          "travelHours": 28.5
+        },
+        {
+          "fareUsd": 863,
+          "travelHours": 27.83
+        },
+        {
+          "fareUsd": 877,
+          "travelHours": 26.33
+        },
+        {
+          "fareUsd": 886,
+          "travelHours": 25.17
+        },
+        {
+          "fareUsd": 930,
+          "travelHours": 24.67
+        },
+        {
+          "fareUsd": 1116,
+          "travelHours": 20.83
+        }
+      ]
+    },
+    {
+      "from": "singapore",
+      "to": "colombo",
+      "options": [
+        {
+          "fareUsd": 497,
+          "travelHours": 11.5
+        },
+        {
+          "fareUsd": 507,
+          "travelHours": 7.67
+        },
+        {
+          "fareUsd": 1208,
+          "travelHours": 7.5
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "male",
+      "options": [
+        {
+          "fareUsd": 786,
+          "travelHours": 31.33
+        },
+        {
+          "fareUsd": 917,
+          "travelHours": 25.83
+        },
+        {
+          "fareUsd": 920,
+          "travelHours": 25
+        },
+        {
+          "fareUsd": 961,
+          "travelHours": 20.67
+        }
+      ]
+    },
+    {
+      "from": "singapore",
+      "to": "male",
+      "options": [
+        {
+          "fareUsd": 594,
+          "travelHours": 20.5
+        },
+        {
+          "fareUsd": 606,
+          "travelHours": 16.5
+        },
+        {
+          "fareUsd": 650,
+          "travelHours": 14.17
+        },
+        {
+          "fareUsd": 665,
+          "travelHours": 9.17
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "bangkok",
+      "options": [
+        {
+          "fareUsd": 640,
+          "travelHours": 42.33
+        },
+        {
+          "fareUsd": 717,
+          "travelHours": 34.83
+        },
+        {
+          "fareUsd": 745,
+          "travelHours": 34.67
+        },
+        {
+          "fareUsd": 803,
+          "travelHours": 30.67
+        },
+        {
+          "fareUsd": 1006,
+          "travelHours": 28.33
+        },
+        {
+          "fareUsd": 1009,
+          "travelHours": 27.67
+        },
+        {
+          "fareUsd": 1012,
+          "travelHours": 23.5
+        },
+        {
+          "fareUsd": 1188,
+          "travelHours": 22.83
+        }
+      ]
+    },
+    {
+      "from": "singapore",
+      "to": "bangkok",
+      "options": [
+        {
+          "fareUsd": 289,
+          "travelHours": 4.83
+        },
+        {
+          "fareUsd": 348,
+          "travelHours": 4.67
+        }
+      ]
+    },
+    {
+      "from": "london",
+      "to": "hong-kong",
+      "options": [
+        {
+          "fareUsd": 668,
+          "travelHours": 35
+        },
+        {
+          "fareUsd": 741,
+          "travelHours": 34
+        },
+        {
+          "fareUsd": 891,
+          "travelHours": 29.83
+        },
+        {
+          "fareUsd": 986,
+          "travelHours": 25.5
+        },
+        {
+          "fareUsd": 1011,
+          "travelHours": 25
+        }
+      ]
+    },
+    {
+      "from": "singapore",
+      "to": "hong-kong",
+      "options": [
+        {
+          "fareUsd": 321,
+          "travelHours": 80.33
+        },
+        {
+          "fareUsd": 412,
+          "travelHours": 13.67
+        },
+        {
+          "fareUsd": 490,
+          "travelHours": 7.67
+        }
+      ]
+    }
+  ]
+}
