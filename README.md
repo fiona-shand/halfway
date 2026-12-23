@@ -6,9 +6,9 @@ Finds the fairest place for two people in different cities to meet.
 
 ![Halfway ranking destinations for Minneapolis and London](docs/screenshot.png)
 
-Move one slider between the lowest total and the fairest split, and another to say what an hour of travel is worth to you. The ranking and the reason for the top pick update as you go.
+Move one slider between the lowest total and the fairest split, and another to say what an hour of travel is worth to you. The ranking, the reason for the top pick and the map update as you go.
 
-**Status:** working demo on saved Minneapolis and London fares. Still to come: a map and choosing your own cities. See [SPEC.md](SPEC.md) for the plan.
+**Status:** working demo on saved Minneapolis and London fares. Still to come: choosing your own cities. See [SPEC.md](SPEC.md) for the plan.
 
 ## How it ranks
 
@@ -47,4 +47,4 @@ A full run is 38 searches.
 
 ## Data
 
-Airport coordinates come from [OurAirports](https://ourairports.com/data/).
+Airport coordinates come from [OurAirports](https://ourairports.com/data/). Map outlines come from [Natural Earth](https://www.naturalearthdata.com) via [world-atlas](https://github.com/topojson/world-atlas).
