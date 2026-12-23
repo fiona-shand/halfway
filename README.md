@@ -2,6 +2,8 @@
 
 Finds the fairest place for two people in different cities to meet.
 
+**Live:** https://fiona-shand.github.io/halfway/
+
 ![Halfway ranking destinations for Minneapolis and London](docs/screenshot.png)
 
 Move one slider between the lowest total and the fairest split, and another to say what an hour of travel is worth to you. The ranking and the reason for the top pick update as you go.
